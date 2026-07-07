@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'SchoolSafeOuting';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-5@1.0/HakgyoansimNadeuriTTF-L.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SchoolSafeOuting';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-5@1.0/HakgyoansimNadeuriTTF-B.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@theme {
+  --font-sans: "Gaegu", "SchoolSafeOuting", "Inter", ui-sans-serif, system-ui;
+  --font-school: "Gaegu", "SchoolSafeOuting", sans-serif;
+}
+
+/* Custom background animations & styling */
+body {
+  font-family: "Gaegu", "SchoolSafeOuting", "Inter", ui-sans-serif, system-ui;
+  background: radial-gradient(circle at top right, #FFFBEB, #FEF3C7);
+  color: #4A3F35;
+  min-height: 100vh;
+}
+
